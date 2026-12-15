@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/UtkarshRana22/UtkarshRana22/main/assets/name-contrib-style.svg" alt="Utkarsh Rana" />
 </p>
 
-<h3 align="center">Full-Stack Systems • Automation • Robotics &amp; Embedded Systems Open Source</h3>
+<h3 align="center">Full-Stack Systems • Automation • Robotics • Embedded Systems • Open Source</h3>
 
 <p align="center">
   <picture>
